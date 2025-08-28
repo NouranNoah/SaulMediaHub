@@ -1,0 +1,136 @@
+.AboutSection {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+  padding: 5%;
+  gap: 0%;
+  width: 100%;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-in-out;
+  overflow: hidden;
+}
+
+.AboutSection.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.AboutSection img {
+  width: 80%;
+  border-radius: 25px;
+  opacity: 0;
+  transform: translateX(100px);
+  transition: all 1s ease-in-out;
+}
+
+.AboutSection .imgAbout{
+    width: 50%;
+}
+.AboutSection.show .imgAbout img:first-child {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.3s;
+}
+
+.AboutSection.show .imgAbout img:last-child {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.6s;
+}
+
+.textAbout {
+  width: 80%;
+  opacity: 0;
+  transform: translateX(-100px);
+  transition: all 1s ease-in-out;
+}
+
+.AboutSection.show .textAbout {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.2s;
+}
+
+.textAbout h1 {
+  font-size: 50px;
+  margin: 5% 0;
+  font-weight: 800;
+}
+
+.textAbout p {
+  font-size: 21px;
+  line-height: 1.5;
+  width: 80%;
+}
+
+/* 📱 الموبايل */
+@media (max-width: 768px) {
+  .AboutSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 10%;
+  }
+
+  .AboutSection .imgAbout {
+    width: 100%;
+  }
+  .AboutSection .imgAbout img:last-child{
+    display: none;
+  }
+
+  .AboutSection img {
+    width: 100%;
+  }
+
+  .textAbout {
+    width: 100%;
+    transform: translateX(0); /* عشان مايبقاش متزحلق بره */
+  }
+
+  .textAbout h1 {
+    font-size: 28px;
+    margin: 20px 0;
+  }
+
+  .textAbout p {
+    font-size: 16px;
+    width: 100%;
+  }
+}
+
+/* 📟 التابلت */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .AboutSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 8%;
+    gap: 30px;
+  }
+
+  .AboutSection .imgAbout {
+    width: 80%;
+  }
+
+  .AboutSection img {
+    width: 100%;
+  }
+
+  .textAbout {
+    width: 90%;
+    transform: translateX(0);
+  }
+
+  .textAbout h1 {
+    font-size: 38px;
+  }
+
+  .textAbout p {
+    font-size: 18px;
+    width: 100%;
+  }
+}

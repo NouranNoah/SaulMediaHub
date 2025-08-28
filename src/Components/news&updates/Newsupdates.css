@@ -1,0 +1,228 @@
+.newsupdatesSection {
+  padding: 40px;
+  background: #f9f9f9;
+  padding-bottom: 5%;
+}
+
+.newsupdatesSection h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 70px;
+  font-weight: 800;
+  color: #333;
+}
+
+.slideContainer {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto; 
+  scroll-snap-type: x mandatory; 
+  padding-bottom: 10px;
+
+  scroll-behavior: smooth; /* يخلي الحركة ناعمة */
+  
+  /* إخفاء الـ scrollbar */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE و Edge */
+}
+
+.slideContainer::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
+
+.slideBox {
+  min-width: 300px; 
+  max-width: 600px;
+  height: 700px;
+  background: #fff;
+  border-radius: 15px;
+  padding: 15px;
+  flex-shrink: 0;
+  scroll-snap-align: start; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease-in-out; /* ترانزيشن ألطف */
+}
+
+.slideBox:hover {
+  transform: translateY(-8px) scale(1.02); /* حركة أجمل */
+}
+.slideBox:hover h2{
+    color: brown;
+}
+.slideBox:hover img{
+    filter: brightness(1);
+}
+.slideBox img {
+  width: 100%;
+  height: 60%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  object-fit: cover;
+  filter: brightness(0.6);
+  transition: all 0.3s ease;
+}
+
+.slideBox h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 10px 0;
+  line-height: 1.3;
+  color: #222;
+  transition: color 0.3s ease;
+}
+
+.slideBox p {
+  font-size: 20px;
+  color: #666;
+}
+
+.slideBox .seeMore {
+  margin-top: 5%;
+  font-weight: bold;
+  color: rgba(165, 42, 42, 0.714);
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.slideBox .seeMore:hover {
+  color: brown;
+}
+
+.emailSection{
+    margin-top: 10%;
+    text-align: center;
+}
+.boxEmail{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 1% 0;
+}
+.emailSection input{
+    width: 70%;
+    padding: 20px 15px;
+    border: none ;
+    outline: none;
+    background-color: rgba(165, 42, 42, 0.121);
+}
+.emailSection input:focus{
+    border:2px solid brown;
+}
+.boxEmail button{
+    padding: 15px 30px;
+    width: 15%;
+    border: none;
+    background-color: brown;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.259);
+}
+.boxEmail button:hover{
+    background-color: rgb(227, 59, 59);
+}
+.message {
+  margin-top: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  color: brown;
+}
+
+
+/* 📱 الموبايل */
+@media (max-width: 768px) {
+  .newsupdatesSection {
+    padding: 20px;
+  }
+
+  .newsupdatesSection h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+  }
+
+  .slideBox {
+    min-width: 250px;
+    max-width: 80%;
+    height: auto; /* نخليه أطول حسب المحتوى */
+    padding: 10px;
+  }
+
+  .slideBox img {
+    height: 200px;
+  }
+
+  .slideBox h2 {
+    font-size: 22px;
+  }
+
+  .slideBox p {
+    font-size: 16px;
+  }
+
+  .boxEmail {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .emailSection input {
+    width: 100%;
+    padding: 15px;
+    font-size: 16px;
+  }
+
+  .boxEmail button {
+    width: 100%;
+    font-size: 18px;
+    padding: 12px;
+  }
+}
+
+/* 📟 التابلت */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .newsupdatesSection {
+    padding: 30px;
+  }
+
+  .newsupdatesSection h1 {
+    font-size: 50px;
+  }
+
+  .slideBox {
+    min-width: 300px;
+    max-width: 70%;
+    height: auto;
+    padding: 12px;
+  }
+
+  .slideBox img {
+    height: 280px;
+  }
+
+  .slideBox h2 {
+    font-size: 26px;
+  }
+
+  .slideBox p {
+    font-size: 18px;
+  }
+
+  .boxEmail {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .emailSection input {
+    width: 90%;
+    padding: 18px;
+  }
+
+  .boxEmail button {
+    width: 60%;
+    font-size: 18px;
+    padding: 14px;
+  }
+}

@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.app {
+  background: white;
+  color: black;
+  transition: all 0.3s ease-in-out;
+}
+
+.app.dark-mode {
+  background: #000;
+  color: #fff;
+}
+.app.dark-mode .OurServicesSection div:nth-child(2),.app.dark-mode .OurServicesSection div:nth-child(6)  {
+    color: black;
+}
+.app.dark-mode .newsupdatesSection {
+    background-color: #000;
+}
+.app.dark-mode .newsupdatesSection h1{
+    color: white;
+}
+.app.dark-mode .slideBox {
+    background-color: #17171797;
+    color: white;
+}
+.app.dark-mode .slideBox h2{
+    color: white;
+}
+.app.dark-mode .emailSection input{
+    background-color: rgba(255, 255, 255, 0.978);
+}
+.app.dark-mode .footerSection{
+    background-color: #1b1b1b6e;
+}
+.app.dark-mode a {
+  color: #fff;
+}
+html {
+  scroll-behavior: smooth;
+}

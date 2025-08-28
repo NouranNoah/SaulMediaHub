@@ -1,0 +1,136 @@
+.WhyChooseSection{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5%;
+    gap: 0%;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-in-out;
+    overflow: hidden;
+}
+.WhyChooseSection.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.WhyChooseSection img {
+  width: 90%;
+  border-radius: 25px;
+  opacity: 0;
+  transform: translateX(100px);
+  transition: all 1s ease-in-out;
+}
+.WhyChooseSection .imgWhyChoose{
+    width: 100%;
+}
+.WhyChooseSection.show .imgWhyChoose img{
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: 0.3s;
+}
+.WhyChooseSection h1{
+    font-size: 50px;
+    margin-bottom: 5%;
+    font-weight: 800;
+}
+.rowChoose{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 5%;
+    margin-bottom: 5%;
+}
+.rowChoose div:first-child{
+    background-color: brown;
+    padding:15px;
+    border-radius: 50%;
+    color: white;
+    font-size: 22px;
+    font-weight: 700;
+}
+.rowChoose h3{
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 1%;
+    color: brown;
+}
+
+/* 📱 الموبايل */
+@media (max-width: 768px) {
+  .WhyChooseSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10%;
+    gap: 20px;
+  }
+
+  .WhyChooseSection .imgWhyChoose {
+    width: 100%;
+  }
+
+  .WhyChooseSection img {
+    width: 100%;
+    border-radius: 15px;
+  }
+
+  .WhyChooseSection h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .rowChoose {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .rowChoose h3 {
+    font-size: 20px;
+  }
+
+  .rowChoose div:first-child {
+    font-size: 18px;
+    padding: 12px;
+  }
+}
+
+/* 📟 التابلت */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .WhyChooseSection {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 8%;
+    gap: 30px;
+  }
+
+  .WhyChooseSection .imgWhyChoose {
+    width: 80%;
+  }
+
+  .WhyChooseSection img {
+    width: 100%;
+  }
+
+  .WhyChooseSection h1 {
+    font-size: 38px;
+  }
+
+  .rowChoose {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .rowChoose h3 {
+    font-size: 22px;
+  }
+
+  .rowChoose div:first-child {
+    font-size: 20px;
+    padding: 14px;
+  }
+}

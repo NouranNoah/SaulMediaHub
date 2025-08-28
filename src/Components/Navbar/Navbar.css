@@ -1,0 +1,95 @@
+.navbarSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: brown;
+  position: fixed;
+  z-index: 100000;
+  width: 100%;
+}
+
+/* الليست */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  color: white;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+.nav-links li a{
+  color: white;
+  font-weight: 600;
+  text-decoration-line: none;
+}
+
+.nav-links li:hover {
+  border-bottom: 1px solid white;
+}
+
+.navbarSection img {
+  width: 100%;
+  max-width: 85px;
+}
+
+.navbarSection .dark {
+  color: black;
+  cursor: pointer;
+  padding: 8px 10px;
+  background-color: white;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: all 0.5s ease-in-out;
+}
+.navbarSection .dark:hover {
+  background-color: rgba(49, 49, 49, 0.559);
+}
+
+/* أيقونة البارز */
+.bars-icon {
+  display: none;
+  font-size: 25px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .bars-icon {
+    display: block;
+  }
+
+  .nav-links {
+    /* نخفيها بس بالـ height والـ opacity */
+    flex-direction: column;
+    gap: 30px;
+    background-color: brown;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out, padding 0.5s ease-in-out;
+    padding: 0 20px;
+  }
+
+  .nav-links.open {
+    max-height: 100vh;
+    opacity: 1;
+    padding: 60px 20px;
+  }
+
+  .iconsNav{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+}
