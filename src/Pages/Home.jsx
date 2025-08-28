@@ -4,7 +4,7 @@ import About from '../Components/About/About'
 import WhyChoose from '../Components/WhyChoose/WhyChoose'
 import OurServices from '../Components/OurServices/OurServices'
 import OnlinePresence from '../Components/OnlinePresence/OnlinePresence'
-import Newsupdates from '../Components/news&updates/newsupdates'
+import Newsupdates from '../Components/news&updates/Newsupdates'
 
 export default function Home() {
   return (
